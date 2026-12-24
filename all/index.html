@@ -747,9 +747,9 @@ article h3{font-family:var(--f-body);font-weight:600}
   .cl-tools{grid-template-columns:1fr}
   .cl,.cl tbody{display:block;min-width:0!important;width:100%}
   .cl thead{display:none}
-  .cl tbody tr{display:grid;grid-template-columns:1fr auto;gap:.25rem .8rem;padding:.8rem .2rem;border-bottom:1px solid var(--line)}
-  .cl td{border:0!important;padding:0!important;min-width:0;overflow-wrap:anywhere;white-space:normal}
-  .cl td.lc{text-align:right}
+  .cl tbody tr{display:grid;grid-template-columns:minmax(8rem,1fr) minmax(0,auto);gap:.25rem .8rem;padding:.8rem .2rem;border-bottom:1px solid var(--line)}
+  .cl td{border:0!important;padding:0!important;min-width:0;overflow-wrap:break-word;white-space:normal}
+  .cl td.lc{text-align:right;white-space:normal}
   .cl td.now,.cl td:nth-child(4){grid-column:1/-1}
   .cl td:nth-child(4){font-size:.84rem;color:var(--muted);line-height:1.45}
 }
