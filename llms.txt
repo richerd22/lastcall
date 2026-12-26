@@ -37,3 +37,6 @@ A cited field guide (282 sources, about 33,124 words) to how nightlife works, ev
 - How do club promoters get paid? Common deals include a flat room rental, a door split from the first dollar, expenses off the top then a split, or a guarantee versus a percentage, whichever is greater. Organizers may also take on a bar minimum, and guest-list promoters are often paid per person who shows up, while VIP promoters earn commission on tables.
 - Why do exit doors open outward? A crowd pushing toward a door cannot pull it open. After the 1942 Cocoanut Grove fire in Boston, codes required all exit doors to swing outward, along with lit exit signs, emergency lighting and widely separated exits.
 - What is Ask for Angela? It is a code phrase: a person who feels unsafe asks bar staff for "Angela" to get discreet help without having to explain. It was created in Lincolnshire, England, in 2016 by Hayley Crawford and has spread to cafes, restaurants and festivals in the UK and abroad, though it only works if staff on shift are trained.
+
+## Search data
+- Every passage with its heading, link and plain text: https://lastcall.cold.fyi/finds.json

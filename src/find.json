@@ -1,0 +1,82 @@
+{
+ "name": "Last Call",
+ "titles": {},
+ "noticed": [
+  [
+   "They put a sticker on my phone",
+   "/culture/#why-did-the-bouncer-put-a-sticker-on-my-phone"
+  ],
+  [
+   "The lights came on at 2",
+   "/laws/#why-do-most-us-bars-close-at-2-a-m"
+  ],
+  [
+   "I was on the list and still waited",
+   "/door/#does-being-on-the-guest-list-guarantee-entry"
+  ],
+  [
+   "He scanned my ID",
+   "/door/#can-a-bar-scan-my-id-and-keep-my-information"
+  ],
+  [
+   "The bottle cost $600",
+   "/money/#how-does-bottle-service-work"
+  ],
+  [
+   "In New York it's 4",
+   "/laws/#why-does-new-york-get-4-a-m"
+  ],
+  [
+   "The doors open outward",
+   "/fire/#why-do-exit-doors-open-outward"
+  ],
+  [
+   "She got in free, I paid",
+   "/door/#are-ladies-nights-legal"
+  ],
+  [
+   "There's a number on the wall",
+   "/fire/#why-is-there-a-capacity-sign-on-the-wall"
+  ],
+  [
+   "I missed the last train",
+   "/economy/#which-cities-run-trains-all-night"
+  ],
+  [
+   "My drink tasted wrong",
+   "/safety/#how-common-is-drink-spiking"
+  ],
+  [
+   "They wouldn't let us in Berghain",
+   "/door/#how-does-the-berghain-door-work"
+  ]
+ ],
+ "headings": {},
+ "also": {},
+ "nextdoor": {
+  "boston": [
+   {
+    "at": "why-is-happy-hour-illegal-in-massachusetts",
+    "name": "Banned in Boston",
+    "url": "https://banned.cold.fyi/bar/#is-happy-hour-really-illegal-in-massachusetts",
+    "text": "Is happy hour really illegal in Massachusetts?"
+   }
+  ],
+  "history": [
+   {
+    "at": "what-was-the-loft-and-why-does-the-paradise-garage-still-matter",
+    "name": "The Mirror Ball",
+    "url": "https://mirrorball.cold.fyi/disco/#did-studio-54-have-a-disco-ball",
+    "text": "Did Studio 54 have a disco ball?"
+   }
+  ],
+  "fire": [
+   {
+    "at": "what-caused-the-station-nightclub-fire",
+    "name": "The Finale",
+    "url": "https://finale.cold.fyi/nightclubs/#what-happened-at-the-station-nightclub-fire",
+    "text": "What happened at The Station nightclub fire?"
+   }
+  ]
+ }
+}
